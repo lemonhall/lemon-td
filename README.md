@@ -108,3 +108,7 @@ src/
 - 模型是程序化硬表面拼装，风格化优先，不等于影视级资产；好处是零资源依赖、体积小、可实时改。
 - 没有寻路绕障（塔不能封路），敌人永远走固定曲线。
 - 音效是合成器，不是录制素材。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
